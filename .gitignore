@@ -1,0 +1,5 @@
+ratings.csv
+movies.csv
+*.zip
+*.parquet
+data/
